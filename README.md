@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm sambukuper
 
-<!--
-**sambukuper/sambukuper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build desktop tools, a Telegram fork and speedrun mods.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **KiloGram** - my Telegram Desktop fork based on AyuGram: key binds, deafen, per-peer volume, custom call sounds and auto-update from GitHub releases.
+- **Nztool** - a Rust tool for One-Armed Robber speedruns: precise timer, Discord Rich Presence and offline licensing. Mirrors on GitLab (n3vzery) and Codeberg (nevzery).
+- **BoneroomsSpeedrunMod** - a BepInEx mod for The Bonerooms: Potato Mode graphics for FPS, an FPS overlay and a fullbright toggle.
+- **Blur AutoClicker (fork)** - toggle-input hotkey, runtime input swap and a two-channel updater on top of upstream.
+
+## Elsewhere
+
+- Codeberg: https://codeberg.org/nevzery
+- GitLab: https://gitlab.com/n3vzery
+- speedrun.com: super moderator of The Bonerooms
